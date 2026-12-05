@@ -41,7 +41,7 @@ if npx --no-install wp-env run tests-cli true > /dev/null 2>&1; then WP_ENV_UP=1
 if [ "$WP_ENV_UP" = 0 ] && [ "$NO_WP_ENV" = 0 ]; then
 	cat >&2 <<-EOF
 	wp-env is not running, so the PHPUnit suite (the CI 'tests' job) cannot run.
-	  Start it:  npm run start     (dev :8414, tests :8415), then re-run this script.
+	  Start it:  npm run start     (dev :8420, tests :8421), then re-run this script.
 	  Or run without it:  $0 $V --no-wp-env
 	    The marker then records PHPUnit as SKIPPED and CI's tests job is the only test gate.
 	No marker written.

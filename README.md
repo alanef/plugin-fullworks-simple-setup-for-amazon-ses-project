@@ -54,7 +54,7 @@ Start the WordPress development environment:
 npm run env:start
 ```
 
-The plugin will be available at `http://localhost:8414`
+The plugin will be available at `http://localhost:8420`
 
 Stop the environment:
 ```bash
@@ -176,7 +176,7 @@ This repository uses the standard Fullworks free-plugin tooling, documented in
 plugin-fullworks-simple-setup-for-amazon-ses-project/                     # repository root: development tooling
 ├── .github/workflows/             # checks.yml on push/PR, release.yml on tag
 ├── tests/                         # PHPUnit suite, run inside wp-env
-├── .wp-env.json                   # dev :8414, tests :8415
+├── .wp-env.json                   # dev :8420, tests :8421
 ├── composer.json                  # dev dependencies and quality scripts
 ├── package.json                   # wp-env and test scripts
 ├── phpunit.xml.dist / run-tests.sh
@@ -185,7 +185,7 @@ plugin-fullworks-simple-setup-for-amazon-ses-project/                     # repo
 
 ```bash
 composer install && npm install        # dev tools
-npm run start                          # http://localhost:8414  (admin / password)
+npm run start                          # http://localhost:8420  (admin / password)
 composer run check                     # PHPCompatibility + security sniffs
 npm test                               # PHPUnit in the wp-env tests container
 composer run build                     # zipped/fullworks-simple-setup-for-amazon-ses-free.zip

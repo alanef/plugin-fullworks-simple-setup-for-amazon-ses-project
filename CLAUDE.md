@@ -15,7 +15,7 @@ hand-edit the managed files listed there.
 | Main file | `fullworks-simple-setup-for-amazon-ses/fullworks-simple-setup-for-amazon-ses.php` |
 | Default branch | `master` |
 | WordPress.org slug | `fullworks-simple-setup-for-amazon-ses` |
-| wp-env ports | dev `8414`, tests `8415` |
+| wp-env ports | dev `8420`, tests `8421` |
 | Version locations | plugin header `Version:`, `readme.txt` `Stable tag:` and `FSSFAS_VERSION` in the main file |
 
 CI fails when the version locations disagree.
@@ -25,7 +25,7 @@ CI fails when the version locations disagree.
 ```bash
 composer install && npm install   # first time
 composer run check                # PHPCompatibility + WordPress security sniffs
-npm run start                     # wp-env (dev :8414, tests :8415, admin/password)
+npm run start                     # wp-env (dev :8420, tests :8421, admin/password)
 npm test                          # PHPUnit inside the wp-env tests container
 npm test -- --filter Foo          # pass PHPUnit args through
 composer run build                # zipped/fullworks-simple-setup-for-amazon-ses-free.zip via wp dist-archive
@@ -117,7 +117,7 @@ This is a WordPress plugin that routes all emails through Amazon SES. The reposi
 # Install all dependencies
 composer install && npm install && cd fullworks-simple-setup-for-amazon-ses && composer install && cd ..
 
-# Start local WordPress environment (http://localhost:8414)
+# Start local WordPress environment (http://localhost:8420)
 npm run env:start
 
 # Run code quality checks

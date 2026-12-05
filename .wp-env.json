@@ -3,8 +3,8 @@
   "plugins": [
     "./fullworks-simple-setup-for-amazon-ses"
   ],
-  "port": 8414,
-  "testsPort": 8415,
+  "port": 8420,
+  "testsPort": 8421,
   "config": {
     "WP_DEBUG": true,
     "WP_DEBUG_DISPLAY": true,
@@ -15,5 +15,8 @@
     "tests": "./tests",
     "vendor": "./vendor",
     "phpunit.xml.dist": "./phpunit.xml.dist"
+  },
+  "lifecycleScripts": {
+    "afterStart": "bin/wp-env-rootless-acl.sh"
   }
 }
