@@ -105,9 +105,8 @@ class SesSender {
 	/**
 	 * Build the complete RFC 5322 message using WordPress' bundled PHPMailer.
 	 *
-	 * PHPMailer validates every address and strips CR/LF from header values, so
-	 * untrusted input that reaches wp_mail() cannot be used to inject extra
-	 * headers into the message handed to Amazon SES.
+	 * PHPMailer validates every address and strips CR/LF from header values
+	 * before the message is handed to Amazon SES.
 	 *
 	 * @param string[]|null $redirect_to Catch-all recipients, or null.
 	 * @return string|null The raw MIME message, or null on failure.
@@ -136,8 +135,7 @@ class SesSender {
 		 * exposes no public function that loads PHPMailer in isolation.
 		 *
 		 * PHPMailer is instantiated on the very next line to validate addresses
-		 * and strip CR/LF from header values, defending against header-injection
-		 * via wp_mail() arguments — see the docblock above. Exception.php is
+		 * and strip CR/LF from header values (see the docblock above). Exception.php is
 		 * deliberately loaded separately, immediately before the try block
 		 * whose catch arms reference \PHPMailer\PHPMailer\Exception.
 		 */
