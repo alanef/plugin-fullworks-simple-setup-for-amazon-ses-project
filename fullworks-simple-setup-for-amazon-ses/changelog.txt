@@ -1,4 +1,4 @@
-= Unreleased =
+= 1.5.1 =
 * Changed: tested up to WordPress 7.2
 
 = 1.5.0 =
