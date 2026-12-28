@@ -24,6 +24,9 @@ docs
 Thumbs.db
 .idea
 .vscode
+.gitattributes
+.wp-env.json
+.wp-env.override.json
 # Development files
 # Build tools
 # Tests

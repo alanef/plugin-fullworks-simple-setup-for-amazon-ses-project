@@ -2,23 +2,23 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Fullworks Simple Setup for Amazon SES 1.3.3\n"
+"Project-Id-Version: Fullworks Simple Setup for Amazon SES 1.5.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fullworks-simple-setup-for-amazon-ses\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-05-24T20:43:17+00:00\n"
+"POT-Creation-Date: 2026-12-28T15:14:55+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.10.0\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: fullworks-simple-setup-for-amazon-ses\n"
 
 #. Plugin Name of the plugin
 #: fullworks-simple-setup-for-amazon-ses.php
-#: src/Admin/SettingsPage.php:25
-#: src/Admin/SettingsPage.php:84
-#: src/Admin/SettingsPage.php:93
+#: src/Admin/SettingsPage.php:27
+#: src/Admin/SettingsPage.php:86
+#: src/Admin/SettingsPage.php:129
 msgid "Fullworks Simple Setup for Amazon SES"
 msgstr ""
 
@@ -42,207 +42,283 @@ msgstr ""
 msgid "https://fullworksplugins.com"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:26
+#: src/Admin/SettingsPage.php:28
 msgid "Fullworks SES"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:59
+#: src/Admin/SettingsPage.php:61
 msgid "Please enter an email address"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:60
+#: src/Admin/SettingsPage.php:62
 msgid "Sending…"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:61
+#: src/Admin/SettingsPage.php:63
 msgid "✓ Test email sent successfully!"
 msgstr ""
 
 #. translators: %s: error message returned from AWS SES.
-#: src/Admin/SettingsPage.php:63
+#: src/Admin/SettingsPage.php:65
+#, php-format
 msgid "✗ Failed: %s"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:64
+#: src/Admin/SettingsPage.php:66
 msgid "the request could not be completed"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:75
+#: src/Admin/SettingsPage.php:77
 msgid "This site sends outgoing email through Amazon Simple Email Service (Amazon SES). When an email is sent, the recipient, sender, subject, message body, and any attachments are transmitted to Amazon Web Services, Inc. for delivery, together with the AWS Access Key ID and region used to authenticate the request. See the <a href=\"https://aws.amazon.com/privacy/\">AWS Privacy Notice</a> for details on how AWS handles this data."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:114
+#: src/Admin/SettingsPage.php:105
+msgid "⚠️ Fullworks SES — staging mail redirect is active."
+msgstr ""
+
+#. translators: %s: catch-all address list.
+#: src/Admin/SettingsPage.php:108
+#, php-format
+msgid "All outgoing email is being rerouted to %s. No real recipient will receive mail."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:112
+msgid "Review settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:117
+msgid "⚠️ Fullworks SES — redirect is misconfigured."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:118
+msgid "A redirect mode is selected but no valid “Redirect To” address is set, so mail is being delivered to its real recipients."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:120
+msgid "Fix settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:150
 msgid "AWS Credentials"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:121
+#: src/Admin/SettingsPage.php:157
 msgid "AWS Access Key ID"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:129
+#: src/Admin/SettingsPage.php:165
 msgid "AWS Secret Access Key"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:137
+#: src/Admin/SettingsPage.php:173
 msgid "AWS Region"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:145
+#: src/Admin/SettingsPage.php:181
 msgid "Sender Settings"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:152
+#: src/Admin/SettingsPage.php:188
 msgid "From Email"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:160
+#: src/Admin/SettingsPage.php:196
 msgid "From Name"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:168
+#: src/Admin/SettingsPage.php:204
+msgid "Email Redirect (Staging)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+msgid "Redirect Mode"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:219
+msgid "Redirect To"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:227
 msgid "Test Email"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:175
-#: src/Admin/SettingsPage.php:335
+#: src/Admin/SettingsPage.php:234
+#: src/Admin/SettingsPage.php:497
 msgid "Send Test Email"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:221
+#: src/Admin/SettingsPage.php:296
 msgid "Enter your AWS credentials below. You can find these in your AWS Console under IAM."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:224
+#: src/Admin/SettingsPage.php:299
 msgid "Credentials can also be defined as PHP constants in <code>wp-config.php</code> (<code>FSSFAS_ACCESS_KEY_ID</code>, <code>FSSFAS_SECRET_ACCESS_KEY</code>, <code>FSSFAS_REGION</code>). When defined, the matching field below is locked and the constant value is used."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:231
+#: src/Admin/SettingsPage.php:306
 msgid "Defined in <code>wp-config.php</code>."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:242
+#: src/Admin/SettingsPage.php:317
 msgid "Configure the default sender information for emails."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:276
+#: src/Admin/SettingsPage.php:351
 msgid "US East (N. Virginia)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:277
+#: src/Admin/SettingsPage.php:352
 msgid "US East (Ohio)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:278
+#: src/Admin/SettingsPage.php:353
 msgid "US West (N. California)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:279
+#: src/Admin/SettingsPage.php:354
 msgid "US West (Oregon)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:280
+#: src/Admin/SettingsPage.php:355
 msgid "EU (Ireland)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:281
+#: src/Admin/SettingsPage.php:356
 msgid "EU (London)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:282
+#: src/Admin/SettingsPage.php:357
 msgid "EU (Paris)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:283
+#: src/Admin/SettingsPage.php:358
 msgid "EU (Frankfurt)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:284
+#: src/Admin/SettingsPage.php:359
 msgid "Asia Pacific (Singapore)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:285
+#: src/Admin/SettingsPage.php:360
 msgid "Asia Pacific (Sydney)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:286
+#: src/Admin/SettingsPage.php:361
 msgid "Asia Pacific (Tokyo)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:287
+#: src/Admin/SettingsPage.php:362
 msgid "Asia Pacific (Seoul)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:288
+#: src/Admin/SettingsPage.php:363
 msgid "Asia Pacific (Mumbai)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:289
+#: src/Admin/SettingsPage.php:364
 msgid "South America (São Paulo)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:318
+#: src/Admin/SettingsPage.php:393
 msgid "This email must be verified in AWS SES."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:329
+#: src/Admin/SettingsPage.php:423
+msgid "Reroute <strong>all</strong> outgoing mail to a fixed catch-all address while still sending it for real through Amazon SES. Useful on staging sites: you see exactly what would have been sent, but no real recipient is contacted. Original recipients are preserved in <code>X-Original-To</code>, <code>X-Original-Cc</code> and <code>X-Original-Bcc</code> headers."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:431
+msgid "Can also be defined as PHP constants in <code>wp-config.php</code> (<code>FSSFAS_REDIRECT_MODE</code>, <code>FSSFAS_REDIRECT_TO</code>). When defined, the matching field below is locked."
+msgstr ""
+
+#. translators: %s: current WordPress environment type.
+#: src/Admin/SettingsPage.php:438
+#, php-format
+msgid "Current environment type: %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:449
+msgid "Never redirect (send to real recipients)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:450
+msgid "Redirect when environment is not production"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:451
+msgid "Always redirect"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:470
+msgid "“Not production” uses the WordPress environment type (WP_ENVIRONMENT_TYPE)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:487
+msgid "Catch-all address(es). Separate multiple addresses with commas."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:491
 msgid "Send a test email to verify your configuration is working correctly."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:334
+#: src/Admin/SettingsPage.php:496
 msgid "your-email@example.com"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:343
+#: src/Admin/SettingsPage.php:505
 msgid "Invalid security token."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:348
+#: src/Admin/SettingsPage.php:510
 msgid "Insufficient permissions."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:352
+#: src/Admin/SettingsPage.php:514
 msgid "Email address required."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:357
+#: src/Admin/SettingsPage.php:519
 msgid "Invalid email address."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:361
+#: src/Admin/SettingsPage.php:523
 msgid "AWS credentials are not configured."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:364
+#: src/Admin/SettingsPage.php:526
 msgid "Fullworks Simple Setup for Amazon SES Test Email"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:365
+#: src/Admin/SettingsPage.php:527
 msgid "This is a test email from your WordPress site using the Fullworks Simple Setup for Amazon SES plugin."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:367
+#: src/Admin/SettingsPage.php:529
 msgid "If you received this email, your AWS SES configuration is working correctly!"
 msgstr ""
 
 #. translators: %s: site name.
-#: src/Admin/SettingsPage.php:370
+#: src/Admin/SettingsPage.php:532
+#, php-format
 msgid "Site: %s"
 msgstr ""
 
 #. translators: %s: site URL.
-#: src/Admin/SettingsPage.php:373
+#: src/Admin/SettingsPage.php:535
+#, php-format
 msgid "URL: %s"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:382
+#: src/Admin/SettingsPage.php:544
 msgid "Test email sent via AWS SES."
 msgstr ""
 
 #. translators: %s: SES error detail.
-#: src/Admin/SettingsPage.php:389
+#: src/Admin/SettingsPage.php:551
+#, php-format
 msgid "SES send failed: %s"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:390
+#: src/Admin/SettingsPage.php:552
 msgid "unknown error (enable WP_DEBUG for details)"
 msgstr ""
